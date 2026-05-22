@@ -1,0 +1,152 @@
+<!-- contacto.html -->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- ICONOS -->
+  <link rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+  <!-- ENCABEZADO -->
+  <header>
+
+    <h1>Hogar de Larga Estancia</h1>
+
+    <nav>
+
+        <ul class="menu">
+
+            <li>
+                <a href="index.html">Inicio</a>
+            </li>
+
+            <li>
+                <a href="informacion.html">Información</a>
+            </li>
+
+            <li class="dropdown">
+
+                <a href="#">
+                    Servicios ▾
+                </a>
+
+                <ul class="submenu">
+
+                    <li>
+                        <a href="atencion-medica.html">
+                            Atención Médica
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="recreacion.html">
+                            Recreación
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="seguridad.html">
+                            Seguridad
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="nutricion.html">
+                            Nutrición
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="emocional.html">
+                            Atención Emocional
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="rehabilitacion.html">
+                            Rehabilitación
+                        </a>
+                    </li>
+
+                </ul>
+
+            </li>
+
+            <li>
+                <a href="contacto.html">Contacto</a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+</header>
+
+  <!-- CONTENIDO -->
+  <main class="contenido">
+
+    <section class="contacto-box">
+
+      <h1>Contáctanos</h1>
+
+      <p>
+        Si deseas más información sobre nuestros servicios,
+        puedes enviarnos un mensaje mediante este formulario.
+      </p>
+
+      <form id="formulario">
+
+        <div class="grupo-input">
+          <label>Nombre</label>
+          <input type="text" placeholder="Digite su nombre" required>
+        </div>
+
+        <div class="grupo-input">
+          <label>Correo electrónico</label>
+          <input type="email" placeholder="Digite su correo" required>
+        </div>
+
+        <div class="grupo-input">
+          <label>Mensaje</label>
+          <textarea rows="6"
+          placeholder="Escriba su mensaje..."
+          required></textarea>
+        </div>
+
+        <button type="submit">
+          Enviar Información
+        </button>
+
+      </form>
+
+    </section>
+
+  </main>
+
+  <!-- MENSAJE EMERGENTE -->
+  <div id="popup" class="popup">
+    <div class="popup-contenido">
+      <i class="fa-solid fa-circle-check"></i>
+      <h2>Información enviada</h2>
+      <p>Gracias por contactarnos.</p>
+
+      <button onclick="cerrarPopup()">
+        Cerrar
+      </button>
+    </div>
+  </div>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+
+</body>
+</html>

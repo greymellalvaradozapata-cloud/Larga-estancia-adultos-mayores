@@ -1,0 +1,55 @@
+[
+    {
+        "id": 1,
+        "nombre": "Atención Médica",
+        "categoria": "Salud",
+        "descripcion": "Control médico y seguimiento de la salud de los adultos mayores.",
+        "responsable": "Dr. Carlos Ramírez",
+        "imagen": "https://images.unsplash.com/photo-1584515933487-779824d29309?q=80&w=1200"
+    },
+
+    {
+        "id": 2,
+        "nombre": "Recreación",
+        "categoria": "Actividades",
+        "descripcion": "Actividades recreativas y dinámicas para promover el bienestar.",
+        "responsable": "María Fernández",
+        "imagen": "https://images.unsplash.com/photo-1516302752625-fcc3c50ae61f?q=80&w=1200"
+    },
+
+    {
+        "id": 3,
+        "nombre": "Seguridad",
+        "categoria": "Protección",
+        "descripcion": "Supervisión y cuidado permanente dentro de las instalaciones.",
+        "responsable": "Luis Gómez",
+        "imagen": "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?q=80&w=1200"
+    },
+
+    {
+        "id": 4,
+        "nombre": "Nutrición",
+        "categoria": "Alimentación",
+        "descripcion": "Planes alimenticios saludables adaptados a cada residente.",
+        "responsable": "Ana López",
+        "imagen": "https://images.unsplash.com/photo-1490645935967-10de6ba17061?q=80&w=1200"
+    },
+
+    {
+        "id": 5,
+        "nombre": "Atención Emocional",
+        "categoria": "Psicología",
+        "descripcion": "Apoyo emocional y acompañamiento psicológico especializado.",
+        "responsable": "Sofía Vargas",
+        "imagen": "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?q=80&w=1200"
+    },
+
+    {
+        "id": 6,
+        "nombre": "Rehabilitación",
+        "categoria": "Fisioterapia",
+        "descripcion": "Ejercicios terapéuticos y rehabilitación física personalizada.",
+        "responsable": "José Morales",
+        "imagen": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?q=80&w=1200"
+    }
+]
